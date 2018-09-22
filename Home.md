@@ -1,6 +1,6 @@
 Welcome to the halium-ja3gxx wiki!
 
-# Preparing Repo
+## Preparing Repo
 
 First of all, you need to install all dependencies 
 
@@ -21,7 +21,7 @@ Then you need to choose and download the source -this could take a while-
 
 `repo sync -c -j 16`
 
-# Downloading device sources and changes
+## Downloading device sources and changes
 
 After finishes, you are gonna need my changes to build halium for ja3gxx
 
@@ -29,7 +29,7 @@ After finishes, you are gonna need my changes to build halium for ja3gxx
 
 You must have all necessary things that you are gonna need to build.
 
-# Building
+## Building
 
 Preparing to build
 
