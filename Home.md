@@ -17,7 +17,8 @@ After that, you are gonna need to prepare the work area
 
 Then you need to choose and download the source -this could take a while-
 
-`repo init -u https://github.com/Halium/android -b halium-7.1 --depth=1`
+`repo init -u https://github.com/Halium/android -b halium-7.1 --depth=1` 
+
 `repo sync -c -j 16`
 
 # Downloading device sources and changes
